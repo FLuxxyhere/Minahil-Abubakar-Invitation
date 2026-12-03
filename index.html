@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Minahil & Abubakar Wedding</title>
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="description" content="You are cordially invited to the Barat of Minahil Asad and Abubakar Shafiq, 30 December 2026.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Minahil weds Abubakar">
+<meta property="og:description" content="You are cordially invited to the Barat · 30 December 2026">
+<meta property="og:image" content="preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500&family=Amiri:wght@400&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, tender and formal
+   IDEA the bride's outfit made into a book: ice-blue silk, silver net, gold zardozi, one mustard motif
+   PICTURE the book: ice-blue cover with scalloped gold border, embroidered vine and sequin dots, opening onto a silver-ivory page
+   COLOUR warm silver-taupe ground, ice blue, antique gold, slate ink, mustard accent
+   TYPE Pinyon Script for names + Cormorant Garamond, Jost for small details
+   LAYOUT book centred on the first screen; the Barat card below; contacts after */
+:root{color-scheme:light;--bg:#dcd6ce;--ice:#a9c6d3;--slate:#2e4756;--ink:#25333b;--page:#f7f5f0;--gold:#a8823a;--gold2:#8d6c2c;--goldl:#d6b866;--mus:#d4ad25;--mute:#5e6b72}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Cormorant Garamond",Georgia,serif;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 22%,#f1eee9 0,rgba(241,238,233,0) 62%),radial-gradient(circle,rgba(168,130,58,.28) 1px,transparent 1.6px) 0 0/26px 26px,radial-gradient(circle,rgba(168,130,58,.18) 1px,transparent 1.6px) 13px 13px/26px 26px;z-index:-1}
+.band{padding-block:clamp(36px,6vw,80px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1100px;margin:0 auto}
+h2{font:500 clamp(34px,5vw,48px)/1.05 "Cormorant Garamond",serif;color:var(--slate);margin:0 0 6px;letter-spacing:-.01em}
+.sub{font-family:Jost,sans-serif;font-size:15px;color:var(--mute);margin:0 0 28px}
+
+/* stage + book */
+.stage{min-height:100svh;display:grid;place-items:center;align-content:center;gap:0;padding-top:calc(env(safe-area-inset-top,0px) + 28px)}
+.book{position:relative;width:min(84vw,360px);aspect-ratio:3/4.2;perspective:1800px}
+.page,.cover{position:absolute;inset:0;border-radius:6px 14px 14px 6px}
+.page{background:linear-gradient(160deg,#fbfaf7,#f1efe9);color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px 30px;box-shadow:0 26px 50px rgba(46,58,66,.28),inset 14px 0 18px -12px rgba(46,71,86,.25)}
+.frame{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.page .small{font-family:Jost,sans-serif;font-size:13px;line-height:1.5;color:var(--mute);margin:0;position:relative}
+.bism{font:400 22px/1.2 Amiri,"Times New Roman",serif;color:var(--gold);margin:0 0 8px;position:relative}
+.names{font:400 clamp(36px,10.5vw,48px)/1 "Pinyon Script",cursive;color:var(--slate);margin:8px 0 0;position:relative}
+.amp{display:block;font:italic 500 24px/1 "Cormorant Garamond",serif;color:var(--gold);margin:4px 0}
+.page .line{font-size:18px;margin:12px 0 0;font-style:italic;position:relative}
+.orn{width:120px;height:22px;display:block}
+.scales{position:relative;background:none;border:0;padding:4px;margin:10px auto 0;cursor:default;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.est{position:relative;font:italic 500 13px/1 "Cormorant Garamond",serif;color:#8a7a5c;margin:6px 0 0;letter-spacing:.06em}
+.secret{position:absolute;inset:0;z-index:3;display:grid;place-items:center;padding:28px;border-radius:inherit;background:rgba(247,245,240,.94);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);cursor:pointer}
+.secret span{display:block;background:#fff;border:1px dashed var(--mus);border-radius:10px;padding:20px 18px;font-size:19px;line-height:1.45;font-style:italic;color:var(--slate);box-shadow:0 10px 26px rgba(46,58,66,.18);animation:stamp .5s cubic-bezier(.3,1.6,.5,1)}
+.secret small{display:block;margin-top:12px;font:13px Jost,sans-serif;font-style:normal;color:var(--mute)}
+@keyframes stamp{from{transform:scale(1.4) rotate(-6deg);opacity:0}}
+.cover{transform-origin:left center;transition:transform 1.5s cubic-bezier(.6,.05,.25,1),opacity .4s 1.3s;transform-style:preserve-3d;cursor:pointer;border:0;padding:0;background:transparent;font:inherit;color:inherit}
+.cover .face{position:absolute;inset:0;border-radius:inherit;backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;overflow:hidden;background:radial-gradient(ellipse at 30% 20%,rgba(255,255,255,.45),transparent 55%),linear-gradient(135deg,#c6dbe4,#a3c1cf 50%,#88aabb);box-shadow:0 26px 50px rgba(46,58,66,.35),inset -2px 0 0 rgba(255,255,255,.3),inset 10px 0 14px -6px rgba(46,71,86,.35)}
+.cover .back{transform:rotateY(180deg);background:#eef0ef}
+.cover.open{transform:rotateY(-178deg);opacity:0;pointer-events:none}
+.cover svg.mandala{width:70%;position:absolute;opacity:.95}
+.mono{position:relative;font:400 64px/1 "Pinyon Script",cursive;color:#8a6824;text-shadow:0 1px 0 rgba(255,255,255,.7),0 2px 6px rgba(46,71,86,.25)}
+.tape{position:absolute;top:0;bottom:0;left:15%;width:11px;background:linear-gradient(90deg,#a3801f,#e3c450 45%,#a8831f);box-shadow:0 0 0 1px rgba(90,70,20,.25),2px 0 4px rgba(46,58,66,.3)}
+.tape::after{content:"";position:absolute;top:62%;left:-9px;width:29px;height:16px;border-radius:50%;border:4px solid #c9a230;box-shadow:0 2px 3px rgba(46,58,66,.3)}
+.stamp{position:absolute;right:9%;bottom:13%;width:28%;transform:rotate(-14deg);opacity:.62}
+.tap{position:absolute;bottom:30px;font-family:Jost,sans-serif;font-size:14px;color:var(--slate);letter-spacing:.04em;animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.45}}
+
+/* tassel + ticket */
+.drawer{width:min(78vw,330px);height:0;overflow:hidden;transition:height .9s cubic-bezier(.3,1.3,.5,1);color:var(--ink);text-align:center;filter:drop-shadow(0 12px 16px rgba(46,58,66,.25))}
+.drawer.out{height:212px}
+.drawer .in{position:relative;background:radial-gradient(circle at 0 66px,transparent 11px,#f3f1ea 12px) left/51% 100% no-repeat,radial-gradient(circle at 100% 66px,transparent 11px,#f3f1ea 12px) right/51% 100% no-repeat;border-radius:0 0 10px 10px;padding:14px 16px 16px}
+.tmeta{display:flex;justify-content:space-between;font-family:Jost,sans-serif;font-size:12px;color:var(--mute);margin-top:2px;text-align:left}
+.tmeta b{display:block;font:600 15px/1.2 "Cormorant Garamond",serif;color:var(--ink)}
+.perf{border-top:2px dashed rgba(168,130,58,.6);margin:12px -4px 12px}
+.dt{display:flex;justify-content:center;align-items:center;gap:14px;font:600 20px/1 "Cormorant Garamond",serif;color:var(--slate)}
+.dt b{font:700 52px/1 "Cormorant Garamond",serif;color:var(--slate)}
+.dt span{border-block:1px solid var(--gold);padding:6px 4px;min-width:62px}
+.count{display:flex;justify-content:center;gap:16px;margin-top:12px;font-family:Jost,sans-serif;font-size:13px;color:var(--mute)}
+.count b{display:block;font:600 22px/1 "Cormorant Garamond",serif;color:var(--ink);font-variant-numeric:tabular-nums}
+.tassel{position:relative;width:60px;height:120px;margin-top:-2px;background:none;border:0;padding:0;cursor:grab;touch-action:none;transition:transform .5s cubic-bezier(.3,1.6,.5,1);opacity:0;pointer-events:none}
+.tassel.ready{opacity:1;pointer-events:auto;transition:transform .5s cubic-bezier(.3,1.6,.5,1),opacity .6s .9s}
+.tassel:active{cursor:grabbing}
+.tassel svg{width:100%;height:100%;overflow:visible}
+.tassel.ready svg{animation:sway 3s ease-in-out infinite;transform-origin:30px 0}
+@keyframes sway{50%{transform:rotate(4deg)}}
+.hint{font-family:Jost,sans-serif;font-size:14px;color:var(--slate);margin:4px 0 0;min-height:22px;text-align:center}
+
+/* event card */
+.deck{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;scrollbar-width:none}
+.deck::-webkit-scrollbar{display:none}
+.ev{flex:0 0 min(86%,340px);scroll-snap-align:center;background:var(--page);color:var(--ink);border-radius:14px;padding:26px 24px;position:relative;box-shadow:0 18px 36px rgba(46,58,66,.2);border-top:6px solid var(--ice)}
+.ev::before{content:"";position:absolute;inset:9px;border:1px solid rgba(168,130,58,.5);border-radius:9px;pointer-events:none}
+.ev .k{font-family:Jost,sans-serif;font-size:13px;color:var(--gold2);margin:0}
+.ev h3{font:400 46px/1.05 "Pinyon Script",cursive;color:var(--slate);margin:6px 0 10px}
+.ev .when{font-size:20px;font-weight:600;margin:0}
+.ev .where{font-size:17px;margin:2px 0 14px;color:var(--mute)}
+.dress{border-top:1px solid rgba(168,130,58,.5);padding-top:12px}
+.dress p{margin:0;font-size:16px}
+.dress .lab{font-family:Jost,sans-serif;font-size:13px;color:var(--mute)}
+.sw{display:flex;gap:8px;margin-top:10px}
+.sw i{width:26px;height:26px;border-radius:50%;box-shadow:inset 0 0 0 2px rgba(255,255,255,.6),0 0 0 1px rgba(0,0,0,.15)}
+.dir{position:relative;display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-family:Jost,sans-serif;font-size:15px;color:#fff;background:var(--slate);padding:10px 18px;border-radius:999px;text-decoration:none;min-height:44px;box-shadow:inset 0 -3px 0 var(--mus)}
+.maplink{font:13px/1.4 Jost,sans-serif;opacity:.75;margin:10px 0 0;overflow-wrap:anywhere}
+.maplink span{-webkit-user-select:all;user-select:all}
+.dir:hover{background:#3d5d6f}
+
+/* contacts */
+.host{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+.card{background:rgba(247,245,240,.7);border:1px solid rgba(168,130,58,.5);border-left:5px solid var(--ice);border-radius:12px;padding:20px 22px}
+.card h3{font:600 24px/1.2 "Cormorant Garamond",serif;color:var(--slate);margin:0 0 6px}
+.card p{margin:0;font-family:Jost,sans-serif;font-size:18px;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.card a{color:var(--slate)}
+footer{text-align:center;font:400 36px/1.2 "Pinyon Script",cursive;color:var(--slate);padding-bottom:calc(48px + env(safe-area-inset-bottom,0px))}
+footer small{display:block;font:13px Jost,sans-serif;color:var(--gold2);margin-top:10px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}}
+</style>
+
+<section class="stage" aria-label="Invitation">
+  <div class="book">
+    <div class="page">
+      <svg class="frame" id="pageFrame" viewBox="0 0 300 420" aria-hidden="true"></svg>
+      <p class="bism" lang="ar" dir="rtl">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+      <p class="small">You are cordially invited to<br>the Barat of our beloved daughter</p>
+      <p class="names" id="nm"><span id="n1"></span><span class="amp">weds</span><span id="n2"></span></p>
+      <button class="scales" id="scales" aria-label="Ornament"><svg class="orn" viewBox="0 0 120 22" aria-hidden="true"><path d="M0 12h40M80 12h40" stroke="#a8823a"/><g fill="none" stroke="#a8823a" stroke-width="1.1"><path d="M60 3v16M54 19h12M49 6h22"/><path d="M49 6l-4 8h8zM71 6l-4 8h8z"/><path d="M44.5 14a4.5 2 0 0 0 9 0M66.5 14a4.5 2 0 0 0 9 0"/></g><circle cx="60" cy="3" r="1.8" fill="#d4ad25"/></svg></button>
+      <p class="line">Kindly grace the occasion<br>as they celebrate the promise they made</p>
+      <p class="est" id="est" style="margin-top:10px"></p>
+      <div class="secret" id="secret" hidden><span><span id="secretTxt" style="all:unset"></span><small>Tap to close</small></span></div>
+    </div>
+    <button class="cover" id="cover" aria-label="Open the invitation">
+      <span class="face">
+        <svg class="frame" id="coverFrame" viewBox="0 0 300 420" aria-hidden="true"></svg>
+        <svg class="mandala" viewBox="-100 -100 200 200" aria-hidden="true" id="mandala"></svg>
+        <span class="mono" id="mono">H&amp;A</span>
+        <span class="tape" aria-hidden="true"></span>
+        <svg class="stamp" viewBox="-60 -60 120 120" aria-hidden="true">
+          <defs><filter id="ink"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.2 1.6"/><feComposite in="SourceGraphic" operator="in"/></filter><path id="ring" d="M0,-40a40,40 0 1,1 -0.1,0"/></defs>
+          <g filter="url(#ink)" fill="none" stroke="#8a6824">
+            <circle r="54" stroke-width="3"/><circle r="47" stroke-width="1.2"/><circle r="28" stroke-width="1.2"/>
+            <text font-family="Jost,sans-serif" font-size="10.5" letter-spacing="2.2" fill="#8a6824" stroke="none"><textPath href="#ring" id="stampTxt">SIGNED · SEALED · 16 · 10 · 2026 ·</textPath></text>
+            <g stroke-width="1.6"><path d="M0-16v28M-8 12h16M-14-11h28"/><path d="M-14-11l-5 10h10zM14-11l-5 10h10z"/><path d="M-19-1a5 2.5 0 0 0 10 0M9-1a5 2.5 0 0 0 10 0"/></g>
+          </g>
+        </svg>
+        <span class="tap">Tap to open</span>
+      </span>
+      <span class="face back"></span>
+    </button>
+  </div>
+  <div class="drawer" id="drawer" aria-live="polite">
+    <div class="in">
+      <div class="tmeta"><div>Date<b id="tDate"></b></div><div>Passengers<b>2</b></div><div style="text-align:right">Ticket<b id="tRef"></b></div></div>
+      <div class="perf"></div>
+      <div class="dt" id="dt"></div>
+      <div class="count" id="count"></div>
+    </div>
+  </div>
+  <button class="tassel" id="tassel" aria-label="Pull the tassel to reveal the date">
+    <svg viewBox="0 0 60 120" aria-hidden="true">
+      <path d="M28.6 0v46M31.4 0v46" stroke="#c9a230" stroke-width="2.6"/>
+      <circle cx="30" cy="50" r="7" fill="#a8823a"/><circle cx="28" cy="48" r="2.4" fill="#f7e2a8"/>
+      <path d="M24 56h12l3 6H21z" fill="#a8823a"/>
+      <g id="fringe"></g>
+      <rect x="20" y="62" width="20" height="5" fill="#d4ad25"/>
+    </svg>
+  </button>
+  <p class="hint" id="hint"></p>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Join us</h2>
+    <p class="sub">The day, the time and the way there.</p>
+    <div class="deck" id="deck" tabindex="0" aria-label="Wedding functions"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="sub">For any questions, or to let the family know you're coming.</p>
+    <div class="host" id="host"></div>
+  </div>
+</section>
+
+<footer>With warm regards<small>Signed, sealed &amp; celebrated</small></footer>
+
+<script>
+{
+/* ====== EDIT EVERYTHING HERE ====== */
+const W = {
+  bride:"Minahil Asad", groom:"Abubakar Shafiq",
+  main:"2026-12-30T18:00:00+05:00", // Barat, the date the tassel reveals
+  // the quiet hints: the court nikah date ,
+  // and the hidden note that appears on a long-press of the little scales ornament
+  signed:"2026-10-16",
+  secret:"Two signatures, two witnesses, one quiet yes. And now, with everyone's duas, we celebrate it with you.",
+  contacts:[
+    {name:"Asad Dar", phone:"0300 4434202"},
+    {name:"Ali Dar", phone:"+92 300 1116718"}
+  ],
+  events:[
+    {k:"Wednesday · 30 December 2026", name:"Barat", when:"6:00 pm to 10:00 pm", where:"Garrison Dynasty", map:"Garrison Dynasty", url:"https://maps.app.goo.gl/DCzsf4DKyJV3j8TVA", dress:"", sw:[]}
+  ]
+};
+/* ================================== */
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+$("n1").textContent=W.bride;$("n2").textContent=W.groom;
+$("mono").textContent=W.bride[0]+"&"+W.groom[0];
+document.title=W.bride.split(" ")[0]+" & "+W.groom.split(" ")[0]+" Wedding";
+
+/* quiet hints */
+const [sy,sm,sd]=W.signed.split("-");
+$("est").textContent=new Date(W.main).toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric",timeZone:"Asia/Karachi"});
+$("secretTxt").textContent=`${sd} · ${sm} · ${sy.slice(2)}. ${W.secret}`;
+$("tDate").textContent=new Date(W.main).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"Asia/Karachi"});
+$("tRef").textContent=`${W.bride[0]}${W.groom[0]}/${sy}/${sm}${sd}`;
+$("stampTxt").textContent=`SIGNED · SEALED · ${sd} · ${sm} · ${sy} ·`;
+{const sc=$("scales"),sec=$("secret");let t=null;
+ const hold=e=>{e.preventDefault();t=setTimeout(()=>{sec.hidden=false},900)};
+ const let_go=()=>clearTimeout(t);
+ sc.addEventListener("pointerdown",hold);["pointerup","pointerleave","pointercancel"].forEach(ev=>sc.addEventListener(ev,let_go));
+ sc.addEventListener("contextmenu",e=>e.preventDefault());
+ sec.addEventListener("click",()=>{sec.hidden=true});}
+
+/* scalloped gold borders, embroidered vine and sequins, like the dress */
+function frame(el,o){
+  let g="",x0=o.inset,y0=o.inset,x1=300-o.inset,y1=420-o.inset,r=o.r;
+  const sc=(ax,ay,bx,by,nx,ny)=>{const L=Math.hypot(bx-ax,by-ay),n=Math.round(L/(2*r)),dx=(bx-ax)/n,dy=(by-ay)/n;let d=`M${ax} ${ay}`;for(let i=1;i<=n;i++)d+=`A${r} ${r} 0 0 ${o.sweep} ${ax+dx*i} ${ay+dy*i}`;return d};
+  g+=`<path d="${sc(x0,y0,x1,y0)}${sc(x1,y0,x1,y1).replace("M","L")}${sc(x1,y1,x0,y1).replace("M","L")}${sc(x0,y1,x0,y0).replace("M","L")}" fill="none" stroke="${o.c}" stroke-width="${o.w}"/>`;
+  g+=`<rect x="${x0+o.gap}" y="${y0+o.gap}" width="${x1-x0-2*o.gap}" height="${y1-y0-2*o.gap}" rx="3" fill="none" stroke="${o.c}" stroke-width=".7" opacity=".7"/>`;
+  if(o.vine){const vi=x0+o.gap+7,vj=y0+o.gap+7,vx=x1-o.gap-7,vy=y1-o.gap-7;
+    const leaf=(x,y,a)=>`<path transform="translate(${x} ${y}) rotate(${a})" d="M0 0C3-4 8-4 10 0C8 4 3 4 0 0Z" fill="${o.c}" opacity=".85"/>`;
+    for(let y=vj+8;y<vy-6;y+=16){g+=leaf(vi,y,y%32<16?-35:215)+leaf(vx,y,y%32<16?215:-35)}
+    for(let x=vi+14;x<vx-8;x+=16){g+=leaf(x,vj,x%32<16?55:125)+leaf(x,vy,x%32<16?-55:-125)}
+    g+=`<path d="M${vi} ${vj}V${vy}M${vx} ${vj}V${vy}M${vi} ${vj}H${vx}M${vi} ${vy}H${vx}" stroke="${o.c}" stroke-width=".6" opacity=".6"/>`;
+    [[vi,vj],[vx,vj],[vi,vy],[vx,vy]].forEach(([x,y])=>g+=`<circle cx="${x}" cy="${y}" r="3.2" fill="${o.m}"/>`)}
+  if(o.seq){let q=7;const rnd=()=>(q=q*16807%2147483647)/2147483647;for(let i=0;i<o.seq;i++){const x=40+rnd()*220,y=48+rnd()*324;g+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(.8+rnd()*1.3).toFixed(1)}" fill="#fff8e0" opacity="${(.45+rnd()*.5).toFixed(2)}"/>`}}
+  el.innerHTML=g}
+frame($("coverFrame"),{inset:9,r:5,sweep:1,gap:9,w:1.4,c:"#a8823a",m:"#d4ad25",vine:true,seq:70});
+frame($("pageFrame"),{inset:8,r:4,sweep:1,gap:7,w:1,c:"#b8964e",m:"#d4ad25",vine:false,seq:0});
+
+/* mandala on cover */
+let m="";
+for(let i=0;i<16;i++){const a=i*22.5;m+=`<g transform="rotate(${a})"><path d="M0-48C10-62 10-78 0-92C-10-78-10-62 0-48Z" fill="none" stroke="#a8823a" stroke-width="1.2"/><circle cy="-70" r="2" fill="#a8823a"/></g>`}
+for(let i=0;i<32;i++)m+=`<circle transform="rotate(${i*11.25})" cy="-44" r="1.6" fill="#a8823a"/>`;
+m+=`<circle r="40" fill="none" stroke="#a8823a" stroke-width="1"/><circle r="95" fill="none" stroke="#a8823a" stroke-width=".8" stroke-dasharray="2 4"/>`;
+$("mandala").innerHTML=m;
+let f="";for(let i=0;i<11;i++){const x=21+i*1.8;f+=`<path d="M${x} 66 Q${x+(i-5)*.6} 90 ${30+(i-5)*2.4} 112" stroke="${i%2?'#d4b062':'#b8913f'}" stroke-width="1.6" fill="none"/>`}
+$("fringe").innerHTML=f;
+
+/* open book */
+const cover=$("cover"),tas=$("tassel"),hint=$("hint"),drawer=$("drawer");
+cover.addEventListener("click",()=>{cover.classList.add("open");tas.classList.add("ready");setTimeout(()=>{hint.textContent="Pull the tassel to reveal the date"},1300)});
+
+/* tassel pull */
+const d=new Date(W.main);
+const day=d.toLocaleDateString("en-GB",{weekday:"short",timeZone:"Asia/Karachi"}),
+  mon=d.toLocaleDateString("en-GB",{month:"short",timeZone:"Asia/Karachi"}),
+  num=d.toLocaleDateString("en-GB",{day:"numeric",timeZone:"Asia/Karachi"}),
+  yr=d.toLocaleDateString("en-GB",{year:"numeric",timeZone:"Asia/Karachi"});
+$("dt").innerHTML=`<span>${esc(day)}</span><b>${esc(num)}</b><span>${esc(mon)} ${esc(yr)}</span>`;
+let revealed=false,y0=null,dy=0;
+function reveal(){if(revealed)return;revealed=true;drawer.classList.add("out");tas.style.transform="translateY(0)";hint.textContent="Save the date";tick();drawer.style.height=drawer.firstElementChild.scrollHeight+"px";setInterval(tick,1000)}
+tas.addEventListener("pointerdown",e=>{y0=e.clientY;dy=0;tas.setPointerCapture(e.pointerId);tas.style.transition="none"});
+tas.addEventListener("pointermove",e=>{if(y0===null)return;dy=Math.max(0,Math.min(90,e.clientY-y0));tas.style.transform=`translateY(${dy}px)`});
+tas.addEventListener("pointerup",()=>{tas.style.transition="";tas.style.transform="translateY(0)";if(dy>40||dy<4)reveal();y0=null});
+tas.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();reveal()}});
+function tick(){let s=Math.max(0,Math.floor((d-Date.now())/1000));const u=[["Days",Math.floor(s/86400)],["Hours",Math.floor(s%86400/3600)],["Mins",Math.floor(s%3600/60)],["Secs",s%60]];$("count").innerHTML=u.map(([l,v])=>`<div><b>${v}</b>${l}</div>`).join("")}
+
+/* events deck */
+const deck=$("deck");
+deck.innerHTML=W.events.map(e=>`<article class="ev"><p class="k">${esc(e.k)}</p><h3>${esc(e.name)}</h3><p class="when">${esc(e.when)}</p><p class="where">${esc(e.where)}</p>${e.dress?`<div class="dress"><p class="lab">Dress code</p><p>${esc(e.dress)}</p><div class="sw">${e.sw.map(c=>`<i style="background:${esc(c)}"></i>`).join("")}</div></div>`:""}<a class="dir" href="${esc(e.url||"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(e.map))}">&#9906; Get directions</a></article>`).join("");
+if(deck.children.length<2)deck.style.justifyContent="center";
+
+/* contacts */
+$("host").innerHTML=W.contacts.map(c=>`<div class="card"><h3>${esc(c.name)}</h3><p><a href="tel:${esc(c.phone.replace(/\s/g,""))}">${esc(c.phone)}</a></p></div>`).join("");
+
+}
+</script>
+
+</html>
